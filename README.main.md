@@ -47,29 +47,10 @@ Most of my work centers around turning practical ideas into reliable systems fro
 
 ### Featured Projects
 
-- [**Vaultly**](https://vaultlydemo.vercel.app)
-
-  A production-style digital banking platform focused on secure transactions, concurrency handling, and financial integrity. <br/>
-  Implements row-level locking, audit trails, and reliable money transfers. <br/>
-  Built with Vue.js, Laravel, and MySQL.
-
-- [**JobNet**](https://jobnet.vercel.app)
-
-  A global recruitment platform connecting job seekers with employers through streamlined hiring workflows. <br/>
-  Integrates Firebase authentication, salary normalization, and role-based access control. <br/>
-  Built with Angular, PHP, and MySQL.
-
-- [**NairaNest**](https://nairanest.vercel.app)
-
-  A core banking simulation designed to model secure account management and financial operations. <br/>
-  Supports atomic balance updates, role-based access control, and analytics dashboards. <br/>
-  Built with React, Node.js, Express, and MongoDB.
-
-- [**Phone OS Simulator**](https://slinkycollins.github.io/Phone-App)
-
-  A browser-based mobile operating system that recreates native smartphone interactions in the browser. <br/>
-  Simulates app state management, persistent storage, USSD validation, Canvas games, and webcam integration. <br/>
-  Built with Vanilla JavaScript.
+- [**Vaultly**](https://vaultlydemo.vercel.app) — Production-grade digital banking platform with secure transactions and concurrency handling.
+- [**JobNet**](https://jobnet.vercel.app) — Global recruitment platform with role-based hiring workflows.
+- [**NairaNest**](https://nairanest.vercel.app) — Core banking simulation with atomic transactions and analytics dashboards.
+- [**Refund Engine**](https://github.com/SlinkyCollins/worknoon-refund-engine) — An AI-powered customer support refund system.
 
 ---
 
